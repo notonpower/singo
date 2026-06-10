@@ -17,6 +17,13 @@
 
 進行状況は `localStorage` に保存されます。リセットはDOPA銀行ページから。
 
+## GitHub Pagesで公開
+
+プッシュすると GitHub Actions が自動でビルドして Pages にデプロイします。
+初回のみリポジトリの **Settings → Pages → Build and deployment → Source** を **「GitHub Actions」** に設定してください。
+
+公開URL: `https://<ユーザー名>.github.io/singo/`
+
 ## 開発
 
 ```bash
